@@ -1,0 +1,113 @@
+Sales and Demand Forecasting using Machine Learning
+
+Internship
+
+Future Interns – Machine Learning Task 1
+
+Project Overview
+
+This project analyses historical retail sales data and uses machine learning techniques to forecast sales and identify business trends.
+
+Dataset
+
+- Dataset: UCI Online Retail Dataset
+- Original records: 541,909
+- Cleaned transactions: 524,878
+- Total revenue: £10,642,110.80
+
+Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Google Colab
+
+Machine Learning Models
+
+1. Linear Regression
+2. Random Forest Regression
+
+Best Model Results
+
+Random Forest Regression:
+
+- MAE: £12,524.82
+- RMSE: £22,437.55
+- R² Score: 0.4614
+
+Project Features
+
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Monthly and daily sales analysis
+- Feature engineering
+- Machine learning model comparison
+- Seven-day sales forecasting
+- Prediction error analysis
+- Business insights and recommendations
+
+Conclusion
+
+The project demonstrates how machine learning can help analyse historical retail sales, identify trends, and support business planning and inventory decisions.
+
+Note
+Sales and Demand Forecasting using Machine Learning
+
+Internship
+
+Future Interns – Machine Learning Task 1
+
+Project Overview
+
+This project analyses historical retail sales data and uses machine learning techniques to forecast sales and identify business trends.
+
+Dataset
+
+- Dataset: UCI Online Retail Dataset
+- Original records: 541,909
+- Cleaned transactions: 524,878
+- Total revenue: £10,642,110.80
+
+Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Google Colab
+
+Machine Learning Models
+
+1. Linear Regression
+2. Random Forest Regression
+
+Best Model Results
+
+Random Forest Regression:
+
+- MAE: £12,524.82
+- RMSE: £22,437.55
+- R² Score: 0.4614
+
+Project Features
+
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Monthly and daily sales analysis
+- Feature engineering
+- Machine learning model comparison
+- Seven-day sales forecasting
+- Prediction error analysis
+- Business insights and recommendations
+
+Conclusion
+
+The project demonstrates how machine learning can help analyse historical retail sales, identify trends, and support business planning and inventory decisions.
+
+Note
+
+The forecasts are based on historical data ending in December 2011 and are intended for project demonstration.
+The forecasts are based on historical data ending in December 2011 and are intended for project demonstration.
